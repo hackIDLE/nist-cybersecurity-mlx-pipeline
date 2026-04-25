@@ -1,0 +1,120 @@
+{
+  "generated_at": "2026-04-22T10:38:09.958617-04:00",
+  "model": "etgohome/hackidle-nist-coder:latest",
+  "base_url": "http://127.0.0.1:11434",
+  "cases_file": "eval/ollama_smoke_cases.json",
+  "total_cases": 5,
+  "passed_cases": 1,
+  "failed_cases": 4,
+  "results": [
+    {
+      "id": "zero-trust-grounding",
+      "prompt": "What does NIST SP 800-207 say zero trust is, and name at least one core logical component from the reference architecture.",
+      "output": "According to NIST SP 800-207, Zero Trust Architecture (ZTA) involves a comprehensive set of policies, processes, technologies, tools, and security controls that are designed for continuous monitoring and adaptive protection against cyber threats. The ZTA Reference Architecture identifies the following core logical components: Identity, Data, Operations, and Threats & Vulnerabilities.",
+      "passed": false,
+      "matches": [
+        "sp 800-207",
+        "zero trust"
+      ],
+      "misses": [
+        [
+          "policy engine",
+          "policy administrator",
+          "policy enforcement point"
+        ]
+      ],
+      "minimum_checks": 3,
+      "elapsed": 1.6880981659924146
+    },
+    {
+      "id": "rmf-steps",
+      "prompt": "Summarize the RMF steps from NIST SP 800-37 Rev. 2.",
+      "output": "According to NIST Special Publication 800-37 Revision 2, \"The Risk Management Framework (RMF) is a process that provides an approach for managing cybersecurity risk in federal information systems and other IT-related assets.\" The five steps of the RMF include: (1) Assess the Security Needs; (2) Conduct a Security Assessment; (3) Determine Applicable Controls; (4) Implement Selected Controls; and (5) Monitor, Review, and Adjust.",
+      "passed": false,
+      "matches": [
+        "800-37",
+        "select",
+        "implement",
+        "assess",
+        "monitor"
+      ],
+      "misses": [
+        [
+          "prepare"
+        ],
+        [
+          "categorize",
+          "categorization"
+        ],
+        [
+          "authorize"
+        ]
+      ],
+      "minimum_checks": 8,
+      "elapsed": 1.2067894999927375
+    },
+    {
+      "id": "cm-6-grounding",
+      "prompt": "Which NIST publication defines control CM-6, what is the control name, and what does it cover?",
+      "output": "Control CM-6 is defined in NIST Special Publication 800-53 Revision 4. The full title of this control is \"Configuration Baseline.\" This control pertains to establishing a configuration baseline for information systems or system components that are under operational control and providing automated mechanisms, where feasible, to detect deviations from the established baseline configurations.",
+      "passed": false,
+      "matches": [
+        "800-53",
+        "cm-6"
+      ],
+      "misses": [
+        [
+          "configuration settings"
+        ]
+      ],
+      "minimum_checks": 3,
+      "elapsed": 0.9059868330077734
+    },
+    {
+      "id": "contractor-remote-access",
+      "prompt": "I need to tighten remote access for contractors. Which NIST publications would you start with, and which control families matter most?",
+      "output": "To tighten remote access for contractors, it is important to follow the guidance provided in NIST Special Publication 800-161 Revision 2: Protecting Information Systems from Insider Threats (https://doi.org/10.6028/NIST.SP.800-161r2). This publication provides detailed guidance on insider threat risk assessment, mitigation strategies, and controls to protect information systems from insider threats. It also includes a checklist of security controls that can be implemented to mitigate the risks associated with insider threats. Additionally, it is important to consider the following control families when tightening remote access for contractors: Access Control (AC), Identity Management (IDM), Security Awareness and Training (SAT). These control families provide the necessary guidance on how to implement controls to protect information systems from insider threats.",
+      "passed": false,
+      "matches": [
+        "ac",
+        "ia"
+      ],
+      "misses": [
+        [
+          "sp 800-53",
+          "sp 800-46",
+          "sp 800-63",
+          "800-53",
+          "800-46",
+          "800-63"
+        ],
+        [
+          "au",
+          "audit",
+          "logging"
+        ]
+      ],
+      "minimum_checks": 3,
+      "elapsed": 1.9953522910072934
+    },
+    {
+      "id": "fips-140-delta",
+      "prompt": "What changed between FIPS 140-2 and FIPS 140-3?",
+      "output": "According to NIST Special Publication 800-59 Rev. 5, Changes Between FIPS 140-2 and FIPS 140-3: - The cryptographic function requirement for the DRBG was changed from allowing a hash-based MAC as an acceptable mechanism for the internal key derivation primitive to requiring that the internal key derivation primitive be a secure pseudorandom number generator. In addition, certain restrictions on the use of deterministic random bit generators were removed; see Section 4.9. - The requirement that each function component in a cryptographic module conform to FIPS 140-2 is no longer mandatory unless otherwise specified by the security policy or other applicable documentation for such components. This change permits modular implementations, where individual functions may be provided by multiple modules (or even external services). - A new section describing the use of key establishment mechanisms as part of cryptographic modules was added; see Section 4.10.",
+      "passed": true,
+      "matches": [
+        "fips 140-2",
+        "fips 140-3"
+      ],
+      "misses": [
+        [
+          "iso",
+          "iso/iec 19790",
+          "19790"
+        ]
+      ],
+      "minimum_checks": 2,
+      "elapsed": 2.2919735000032233
+    }
+  ]
+}
