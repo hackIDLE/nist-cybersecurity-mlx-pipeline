@@ -1,6 +1,6 @@
 # NIST Cybersecurity Fine-Tuning Pipeline
 
-> **Project moved.** The NIST data preparation, MLX training, evaluation, and local Ollama export tools moved to [Open Control Tools](https://github.com/ethanolivertroy/open-ctrl-tools) under `nist-cybersecurity-mlx-pipeline/`. The model cards and upload scripts stay in this archive. The datasets and models remain available from the registry accounts listed under [Published outputs](#published-outputs).
+> **Project moved.** The NIST data preparation, MLX training, evaluation, and local Ollama export tools moved to [Open Control Tools](https://github.com/ethanolivertroy/open-ctrl-tools/tree/main/demos/nist-cybersecurity-mlx-pipeline) under `demos/nist-cybersecurity-mlx-pipeline/`. The model cards and upload scripts stay in this archive. The datasets and models remain available from the registry accounts listed under [Published outputs](#published-outputs).
 
 This repo is the release version of the NIST dataset and MLX fine-tuning workflow I built under hackIDLE.
 
